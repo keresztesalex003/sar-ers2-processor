@@ -17,4 +17,4 @@ MATLAB Live Script (`Processing_chain.mlx`) for processing ERS-2 Level 0 SAR raw
 
 
 ## Input Data
-Download the raw/LDR archives (`.zip`) from [BME OneDrive](https://bmeedu-my.sharepoint.com/:f:/r/personal/keresztesalexzsolt_edu_bme_hu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fkeresztesalexzsolt%5Fbme%5Fhu%2FDocuments%2FAlex%20Zsolt%20Keresztes%20%2D%20BSc%20Thesis%20%2D%20SAR%20RAW%20DATA&share=cgqxqwJLD8FwQrtiaQ7DcHx9EgUD2mZ%2FDWk%5F1NqCKPPFfNyWiCA) and extract the `.raw` and `.ldr` files into the working folder.
+Download the raw/LDR archives (`.zip`) from [BME OneDrive](https://bmeedu-my.sharepoint.com/:f:/r/personal/keresztesalexzsolt_edu_bme_hu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fkeresztesalexzsolt%5Fedu%5Fbme%5Fhu%2FDocuments%2FAlex%20Zsolt%20Keresztes%20%2D%20BSc%20Thesis%20%2D%20SAR%20RAW%20DATA&share=cgqxqwJL0BFwQrtiAQ7DeHx9EgUD2mZ%2DW%5F1NqCKPPPFfNyWiCA) and extract the `.raw` and `.ldr` files into the working folder.
